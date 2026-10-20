@@ -1,0 +1,94 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "r718",
+    "version": "3.0.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "r718-3.0.6.jar",
+          "url": "r718-3.0.6.jar",
+          "size": 15615,
+          "sha512": "0e965c803a54695d19b823a626c7451d2ad53ce45233ae741735a96132a84cf2a07652dc188e46e2d7d961d6b6a3c6fafa99cb6c7447981eb9dd3b3eb7aea581",
+          "sha256": "e2dce78c51b203a602d0df9f9f16cae9b824d506a68a73be0a6c67b7d50b5b29",
+          "sha1": "916a09094438541db18279b510b0ee1ba3d801b0",
+          "md5": "168d184f60c93d0ffa0b441ccd04b95e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.107.Final"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "definition",
+          "version": {
+            "requires": "3.0.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "r718-3.0.6.jar",
+          "url": "r718-3.0.6.jar",
+          "size": 15615,
+          "sha512": "0e965c803a54695d19b823a626c7451d2ad53ce45233ae741735a96132a84cf2a07652dc188e46e2d7d961d6b6a3c6fafa99cb6c7447981eb9dd3b3eb7aea581",
+          "sha256": "e2dce78c51b203a602d0df9f9f16cae9b824d506a68a73be0a6c67b7d50b5b29",
+          "sha1": "916a09094438541db18279b510b0ee1ba3d801b0",
+          "md5": "168d184f60c93d0ffa0b441ccd04b95e"
+        }
+      ]
+    }
+  ]
+}
