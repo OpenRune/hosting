@@ -1,0 +1,198 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.filby",
+    "module": "clientscript-compiler",
+    "version": "0.0.8-openrune",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "me.filby",
+          "module": "runescript-compiler",
+          "version": {
+            "requires": "0.0.8-openrune"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "clientscript-compiler-0.0.8-openrune.jar",
+          "url": "clientscript-compiler-0.0.8-openrune.jar",
+          "size": 1578086,
+          "sha512": "070d1b6e6a6ead5f43160bd90cf7164ac38d6718304f0b5115febbce190b06b57d79185255bc4f29758c016e475659e4aa2ebfb159a10f45cc704d9c9351bf79",
+          "sha256": "efe0f7fdb37d1ff7c50f86470994f0ffd0072e9a4c170e6277a5a2ff94f6192f",
+          "sha1": "6a1ccd357199a8e80b5b8ca2cc7cddce77611483",
+          "md5": "9da5bc8bc840dc0f46db9a32ca5217b7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.4.0-jre"
+          },
+          "excludes": [
+            {
+              "group": "com.google.j2objc",
+              "module": "j2objc-annotations"
+            },
+            {
+              "group": "com.google.code.findbugs",
+              "module": "jsr305"
+            },
+            {
+              "group": "org.codehaus.mojo",
+              "module": "animal-sniffer-annotations"
+            },
+            {
+              "group": "com.google.errorprone",
+              "module": "error_prone_annotations"
+            }
+          ]
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.116.Final"
+          }
+        },
+        {
+          "group": "cc.ekblad",
+          "module": "4koma",
+          "version": {
+            "requires": "1.2.0-openrune"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          },
+          "excludes": [
+            {
+              "group": "com.google.errorprone",
+              "module": "error_prone_annotations"
+            }
+          ]
+        },
+        {
+          "group": "ch.qos.logback",
+          "module": "logback-classic",
+          "version": {
+            "requires": "1.2.11"
+          }
+        },
+        {
+          "group": "me.filby",
+          "module": "runescript-compiler",
+          "version": {
+            "requires": "0.0.8-openrune"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "clientscript-compiler-0.0.8-openrune.jar",
+          "url": "clientscript-compiler-0.0.8-openrune.jar",
+          "size": 1578086,
+          "sha512": "070d1b6e6a6ead5f43160bd90cf7164ac38d6718304f0b5115febbce190b06b57d79185255bc4f29758c016e475659e4aa2ebfb159a10f45cc704d9c9351bf79",
+          "sha256": "efe0f7fdb37d1ff7c50f86470994f0ffd0072e9a4c170e6277a5a2ff94f6192f",
+          "sha1": "6a1ccd357199a8e80b5b8ca2cc7cddce77611483",
+          "md5": "9da5bc8bc840dc0f46db9a32ca5217b7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "clientscript-compiler-0.0.8-openrune-sources.jar",
+          "url": "clientscript-compiler-0.0.8-openrune-sources.jar",
+          "size": 1414044,
+          "sha512": "1f5836e385be38e3cf8052b1c67e23dec0ed85458293c1018743ccd12aea2c898b0db2d5d9dfe92beacc3fb27ae939f6c49520c9d3772a4aa06a4d920df227c4",
+          "sha256": "b9286e7b9b4544c634a7198f959c0d68d26d398d37b6c7ca68abcae29ba748fe",
+          "sha1": "12fe6b14506ff0f4c0fb284fb51785430f828666",
+          "md5": "e4e6f68f87b0e0b21bb4e34d40bd0845"
+        },
+        {
+          "name": "clientscript-compiler-0.0.8-openrune-sources.jar",
+          "url": "clientscript-compiler-0.0.8-openrune-sources.jar",
+          "size": 1414044,
+          "sha512": "1f5836e385be38e3cf8052b1c67e23dec0ed85458293c1018743ccd12aea2c898b0db2d5d9dfe92beacc3fb27ae939f6c49520c9d3772a4aa06a4d920df227c4",
+          "sha256": "b9286e7b9b4544c634a7198f959c0d68d26d398d37b6c7ca68abcae29ba748fe",
+          "sha1": "12fe6b14506ff0f4c0fb284fb51785430f828666",
+          "md5": "e4e6f68f87b0e0b21bb4e34d40bd0845"
+        }
+      ]
+    }
+  ]
+}
