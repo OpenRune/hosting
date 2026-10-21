@@ -45,11 +45,11 @@
         {
           "name": "clientscript-compiler-0.0.8-openrune.jar",
           "url": "clientscript-compiler-0.0.8-openrune.jar",
-          "size": 1578086,
-          "sha512": "070d1b6e6a6ead5f43160bd90cf7164ac38d6718304f0b5115febbce190b06b57d79185255bc4f29758c016e475659e4aa2ebfb159a10f45cc704d9c9351bf79",
-          "sha256": "efe0f7fdb37d1ff7c50f86470994f0ffd0072e9a4c170e6277a5a2ff94f6192f",
-          "sha1": "6a1ccd357199a8e80b5b8ca2cc7cddce77611483",
-          "md5": "9da5bc8bc840dc0f46db9a32ca5217b7"
+          "size": 215152,
+          "sha512": "3adc13ddfaae8c6c7e9fac8d94640bbf0ef170e97026fa83cea424ddc929b9b3588d0ecfd00650f3ec84a30cf12aee71d2b4f89414d0311c3568a4e0d4325128",
+          "sha256": "ef8f97d46d5a358ad0dbbc7b923cfd2502e89c6330db60d42c72c96f7cd434bd",
+          "sha1": "d1035e17962a3a932df5348ef4a6f5834ff68029",
+          "md5": "39cdb77b541ae2277ef3d6e6245dc3ff"
         }
       ]
     },
@@ -157,11 +157,11 @@
         {
           "name": "clientscript-compiler-0.0.8-openrune.jar",
           "url": "clientscript-compiler-0.0.8-openrune.jar",
-          "size": 1578086,
-          "sha512": "070d1b6e6a6ead5f43160bd90cf7164ac38d6718304f0b5115febbce190b06b57d79185255bc4f29758c016e475659e4aa2ebfb159a10f45cc704d9c9351bf79",
-          "sha256": "efe0f7fdb37d1ff7c50f86470994f0ffd0072e9a4c170e6277a5a2ff94f6192f",
-          "sha1": "6a1ccd357199a8e80b5b8ca2cc7cddce77611483",
-          "md5": "9da5bc8bc840dc0f46db9a32ca5217b7"
+          "size": 215152,
+          "sha512": "3adc13ddfaae8c6c7e9fac8d94640bbf0ef170e97026fa83cea424ddc929b9b3588d0ecfd00650f3ec84a30cf12aee71d2b4f89414d0311c3568a4e0d4325128",
+          "sha256": "ef8f97d46d5a358ad0dbbc7b923cfd2502e89c6330db60d42c72c96f7cd434bd",
+          "sha1": "d1035e17962a3a932df5348ef4a6f5834ff68029",
+          "md5": "39cdb77b541ae2277ef3d6e6245dc3ff"
         }
       ]
     },
@@ -177,20 +177,20 @@
         {
           "name": "clientscript-compiler-0.0.8-openrune-sources.jar",
           "url": "clientscript-compiler-0.0.8-openrune-sources.jar",
-          "size": 1414044,
-          "sha512": "1f5836e385be38e3cf8052b1c67e23dec0ed85458293c1018743ccd12aea2c898b0db2d5d9dfe92beacc3fb27ae939f6c49520c9d3772a4aa06a4d920df227c4",
-          "sha256": "b9286e7b9b4544c634a7198f959c0d68d26d398d37b6c7ca68abcae29ba748fe",
-          "sha1": "12fe6b14506ff0f4c0fb284fb51785430f828666",
-          "md5": "e4e6f68f87b0e0b21bb4e34d40bd0845"
+          "size": 50987,
+          "sha512": "001cac8a95be9f90d596568ce50eddf8ba1814fc945495de5aab928a53bfcf205067669b66f0987dc527ea239c04ac4b7329cd7d89705bb4247ff11d4c2b33b9",
+          "sha256": "b891fe3e782e2695195e8dd59a392d841726a880deab8681273dcc0ec0baa1a3",
+          "sha1": "509981af3e5c130e8e83014134b64eb2e11cc227",
+          "md5": "389e4a74ad5722a7cd811ee27496a72b"
         },
         {
           "name": "clientscript-compiler-0.0.8-openrune-sources.jar",
           "url": "clientscript-compiler-0.0.8-openrune-sources.jar",
-          "size": 1414044,
-          "sha512": "1f5836e385be38e3cf8052b1c67e23dec0ed85458293c1018743ccd12aea2c898b0db2d5d9dfe92beacc3fb27ae939f6c49520c9d3772a4aa06a4d920df227c4",
-          "sha256": "b9286e7b9b4544c634a7198f959c0d68d26d398d37b6c7ca68abcae29ba748fe",
-          "sha1": "12fe6b14506ff0f4c0fb284fb51785430f828666",
-          "md5": "e4e6f68f87b0e0b21bb4e34d40bd0845"
+          "size": 50987,
+          "sha512": "001cac8a95be9f90d596568ce50eddf8ba1814fc945495de5aab928a53bfcf205067669b66f0987dc527ea239c04ac4b7329cd7d89705bb4247ff11d4c2b33b9",
+          "sha256": "b891fe3e782e2695195e8dd59a392d841726a880deab8681273dcc0ec0baa1a3",
+          "sha1": "509981af3e5c130e8e83014134b64eb2e11cc227",
+          "md5": "389e4a74ad5722a7cd811ee27496a72b"
         }
       ]
     }

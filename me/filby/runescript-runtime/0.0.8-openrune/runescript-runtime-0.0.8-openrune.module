@@ -39,10 +39,10 @@
           "name": "runescript-runtime-0.0.8-openrune.jar",
           "url": "runescript-runtime-0.0.8-openrune.jar",
           "size": 47558,
-          "sha512": "116633a47dad77f1f9c40ff23635594ebaae06cd62f841c738d4ef59fe792a2e3961237e0f778e20c67e9b0d497dfcde296cc0d1f08d25c56708782ad8ff31a9",
-          "sha256": "3d601c0b28aae2b80a43f352fdc6818281595e0ea198aaffa7d713c45b816cb5",
-          "sha1": "c30bd993a1798391ad42f22bf138b979a67cfdbe",
-          "md5": "509736fba4842acfb795ebc626780e3a"
+          "sha512": "a859497cb862502fc77d109de1b13597b46f9cc15741e2f20a260ae03f2da224c004b6bcb52c85bb2319451380011dcf1b88cc3a415e08510fd4975c4a5f4b08",
+          "sha256": "fda16e8e56dec9e8ee2dac5418fea66f9624356574091e6e1340510f17a39201",
+          "sha1": "f91905dd868c0d564237674f5004ee5442503b91",
+          "md5": "b57d3d75a6990905739c4185f39a4841"
         }
       ]
     },
@@ -117,10 +117,10 @@
           "name": "runescript-runtime-0.0.8-openrune.jar",
           "url": "runescript-runtime-0.0.8-openrune.jar",
           "size": 47558,
-          "sha512": "116633a47dad77f1f9c40ff23635594ebaae06cd62f841c738d4ef59fe792a2e3961237e0f778e20c67e9b0d497dfcde296cc0d1f08d25c56708782ad8ff31a9",
-          "sha256": "3d601c0b28aae2b80a43f352fdc6818281595e0ea198aaffa7d713c45b816cb5",
-          "sha1": "c30bd993a1798391ad42f22bf138b979a67cfdbe",
-          "md5": "509736fba4842acfb795ebc626780e3a"
+          "sha512": "a859497cb862502fc77d109de1b13597b46f9cc15741e2f20a260ae03f2da224c004b6bcb52c85bb2319451380011dcf1b88cc3a415e08510fd4975c4a5f4b08",
+          "sha256": "fda16e8e56dec9e8ee2dac5418fea66f9624356574091e6e1340510f17a39201",
+          "sha1": "f91905dd868c0d564237674f5004ee5442503b91",
+          "md5": "b57d3d75a6990905739c4185f39a4841"
         }
       ]
     },
@@ -137,19 +137,19 @@
           "name": "runescript-runtime-0.0.8-openrune-sources.jar",
           "url": "runescript-runtime-0.0.8-openrune-sources.jar",
           "size": 15533,
-          "sha512": "92f186c36320d3c362044aff9a4f63d7bb51b2ea44b9f0d7d3dbcee6af2f56616a4d095167351b14ac7ea16d276e8ccda34fd581822eeed8ed891a5ac061804d",
-          "sha256": "3607b0a234a60a3c579c636cd4c3304d380d801e4c53dc149a64e4df7cca73d0",
-          "sha1": "65714b51bc454a03bdfb85048022415b26c37a5d",
-          "md5": "afc159d1889af1da9e102a685eead42f"
+          "sha512": "c391c2b7bc5f3d1c5b5e2a9d8649927d91c34058260b85c783eed569c49e9ee0a907f884663be81bfce2706e0ee66d0c1266e557cf834abc3bd39b4812f8afc3",
+          "sha256": "05884822969fefaff10e94bcea43634268d58d8cbf71e856b39e9a516e0f2415",
+          "sha1": "dcd5487f6a14807ca084be13bfe6d129b93201ff",
+          "md5": "50b0b2e4516c38f62be4d5f6dfd54eef"
         },
         {
           "name": "runescript-runtime-0.0.8-openrune-sources.jar",
           "url": "runescript-runtime-0.0.8-openrune-sources.jar",
           "size": 15533,
-          "sha512": "92f186c36320d3c362044aff9a4f63d7bb51b2ea44b9f0d7d3dbcee6af2f56616a4d095167351b14ac7ea16d276e8ccda34fd581822eeed8ed891a5ac061804d",
-          "sha256": "3607b0a234a60a3c579c636cd4c3304d380d801e4c53dc149a64e4df7cca73d0",
-          "sha1": "65714b51bc454a03bdfb85048022415b26c37a5d",
-          "md5": "afc159d1889af1da9e102a685eead42f"
+          "sha512": "c391c2b7bc5f3d1c5b5e2a9d8649927d91c34058260b85c783eed569c49e9ee0a907f884663be81bfce2706e0ee66d0c1266e557cf834abc3bd39b4812f8afc3",
+          "sha256": "05884822969fefaff10e94bcea43634268d58d8cbf71e856b39e9a516e0f2415",
+          "sha1": "dcd5487f6a14807ca084be13bfe6d129b93201ff",
+          "md5": "50b0b2e4516c38f62be4d5f6dfd54eef"
         }
       ]
     }

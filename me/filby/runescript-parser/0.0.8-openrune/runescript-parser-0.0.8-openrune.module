@@ -45,11 +45,11 @@
         {
           "name": "runescript-parser-0.0.8-openrune.jar",
           "url": "runescript-parser-0.0.8-openrune.jar",
-          "size": 226172,
-          "sha512": "fabd7b1b44306f7e624196e8fb8635ed5e27523fb172b5fb787e87fab801b3340ccfcdb6abbe962f5ea24e7bb4d30e5fe7ef6677dda1b8317c13ec94a5cbc900",
-          "sha256": "f3de611aa905dedb0c8a1e37beca2cc9a34c7c03644f9bf369493c6d702b6465",
-          "sha1": "3643bfc596e6970b65f10c0fa88f12a80ec93a30",
-          "md5": "64a5686479a54c3c8429fdfb6b10af00"
+          "size": 226663,
+          "sha512": "2591f71b5dad02dd541e8be80cf8db1f4c2ccd4b34a35f03c852d107836372f7d74da0cdc6f9f74ac4d74c497e571b2af465fe1fc3820e5ec60ec555515e01fd",
+          "sha256": "dd884a44edabb667bb6bb55f5397ef5682aff82de55b4156c55efd7f426402c2",
+          "sha1": "34873cdf94bcab96d4f57c92cb4db54fefb7fd21",
+          "md5": "8e122ce2d5b66f9386119a1753f144f5"
         }
       ]
     },
@@ -116,11 +116,11 @@
         {
           "name": "runescript-parser-0.0.8-openrune.jar",
           "url": "runescript-parser-0.0.8-openrune.jar",
-          "size": 226172,
-          "sha512": "fabd7b1b44306f7e624196e8fb8635ed5e27523fb172b5fb787e87fab801b3340ccfcdb6abbe962f5ea24e7bb4d30e5fe7ef6677dda1b8317c13ec94a5cbc900",
-          "sha256": "f3de611aa905dedb0c8a1e37beca2cc9a34c7c03644f9bf369493c6d702b6465",
-          "sha1": "3643bfc596e6970b65f10c0fa88f12a80ec93a30",
-          "md5": "64a5686479a54c3c8429fdfb6b10af00"
+          "size": 226663,
+          "sha512": "2591f71b5dad02dd541e8be80cf8db1f4c2ccd4b34a35f03c852d107836372f7d74da0cdc6f9f74ac4d74c497e571b2af465fe1fc3820e5ec60ec555515e01fd",
+          "sha256": "dd884a44edabb667bb6bb55f5397ef5682aff82de55b4156c55efd7f426402c2",
+          "sha1": "34873cdf94bcab96d4f57c92cb4db54fefb7fd21",
+          "md5": "8e122ce2d5b66f9386119a1753f144f5"
         }
       ]
     },
@@ -136,20 +136,20 @@
         {
           "name": "runescript-parser-0.0.8-openrune-sources.jar",
           "url": "runescript-parser-0.0.8-openrune-sources.jar",
-          "size": 74294,
-          "sha512": "6abc83415c1937f78eb7728408cdaffee65471f143472b7cbdc658b525b02f2c813f3d86e44225475b23daed518a808397e696ea31a40cb5a0512d333c3e371c",
-          "sha256": "3142d0f3f2e9b1c3bf4ea4b566d770af5000a0506745053ebd075bf5a22d5dbe",
-          "sha1": "362ac3eaad8db104811fe309721122f541e654d7",
-          "md5": "ba7bc49833edd029631d3bae7b2ca453"
+          "size": 73491,
+          "sha512": "2451940b6a28cc83d5edd679326160193de65a2888f9cad168ee4cad0d922394b0815879f33c2539f1e49e84d4fcfec0d5f1b71b4a07a0b0c8e70ceb3966e115",
+          "sha256": "bc09bdabd9311a53c729c70dac6e4f6179dcc8b9d8ad97f388fe92fba1cf2aa9",
+          "sha1": "e568ffe48147955354e2629425f5a72144931304",
+          "md5": "f662e9db2dfdcecdb98d04e0ee5b0dd8"
         },
         {
           "name": "runescript-parser-0.0.8-openrune-sources.jar",
           "url": "runescript-parser-0.0.8-openrune-sources.jar",
-          "size": 74294,
-          "sha512": "6abc83415c1937f78eb7728408cdaffee65471f143472b7cbdc658b525b02f2c813f3d86e44225475b23daed518a808397e696ea31a40cb5a0512d333c3e371c",
-          "sha256": "3142d0f3f2e9b1c3bf4ea4b566d770af5000a0506745053ebd075bf5a22d5dbe",
-          "sha1": "362ac3eaad8db104811fe309721122f541e654d7",
-          "md5": "ba7bc49833edd029631d3bae7b2ca453"
+          "size": 73491,
+          "sha512": "2451940b6a28cc83d5edd679326160193de65a2888f9cad168ee4cad0d922394b0815879f33c2539f1e49e84d4fcfec0d5f1b71b4a07a0b0c8e70ceb3966e115",
+          "sha256": "bc09bdabd9311a53c729c70dac6e4f6179dcc8b9d8ad97f388fe92fba1cf2aa9",
+          "sha1": "e568ffe48147955354e2629425f5a72144931304",
+          "md5": "f662e9db2dfdcecdb98d04e0ee5b0dd8"
         }
       ]
     }
