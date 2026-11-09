@@ -1,0 +1,108 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "osrs-fs",
+    "version": "3.0.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "osrs-fs-3.0.8.jar",
+          "url": "osrs-fs-3.0.8.jar",
+          "size": 27055,
+          "sha512": "b5f433bd9158f8ce39dc2277f7bda93fa7e82189cf3f2f93bdf01f9196d2875e46e1a741bad258a1c97be4378d9b903bcb2a3fd851483faf271dba68c6c96407",
+          "sha256": "7ac98667bedca76f7a0bf2ed9ca02e4592e29323be5af12046a6a1de79ddd427",
+          "sha1": "54c328767015588eb41c1c48c2dd504727d2f163",
+          "md5": "947850baf0143986534231de32d6b33b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "osrs",
+          "version": {
+            "requires": "3.0.8"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "filesystem",
+          "version": {
+            "requires": "3.0.8"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "filestore",
+          "version": {
+            "requires": "3.0.8"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "definition",
+          "version": {
+            "requires": "3.0.8"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "osrs-fs-3.0.8.jar",
+          "url": "osrs-fs-3.0.8.jar",
+          "size": 27055,
+          "sha512": "b5f433bd9158f8ce39dc2277f7bda93fa7e82189cf3f2f93bdf01f9196d2875e46e1a741bad258a1c97be4378d9b903bcb2a3fd851483faf271dba68c6c96407",
+          "sha256": "7ac98667bedca76f7a0bf2ed9ca02e4592e29323be5af12046a6a1de79ddd427",
+          "sha1": "54c328767015588eb41c1c48c2dd504727d2f163",
+          "md5": "947850baf0143986534231de32d6b33b"
+        }
+      ]
+    }
+  ]
+}

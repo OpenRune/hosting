@@ -1,0 +1,108 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "r718-fs",
+    "version": "3.0.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "r718-fs-3.0.8.jar",
+          "url": "r718-fs-3.0.8.jar",
+          "size": 7584,
+          "sha512": "c12126a3fea72dc58dfe5bbcb753a9abc5056d4d96351021a0b2ca7d2507b4445b8c16092971c37b346189e3165509ca3a904ecb271be5f17be2352babfdb35e",
+          "sha256": "8d527bd87c33015215247212367d62d7f1e1f45f139bde50d482444a0ffe7d51",
+          "sha1": "b00ad33020724d1ff44264bb9d8bf28e44d1e92f",
+          "md5": "5cecc4724cd1b9a70bac18e832d76871"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "filestore",
+          "version": {
+            "requires": "3.0.8"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "definition",
+          "version": {
+            "requires": "3.0.8"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "r718",
+          "version": {
+            "requires": "3.0.8"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "filesystem",
+          "version": {
+            "requires": "3.0.8"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "r718-fs-3.0.8.jar",
+          "url": "r718-fs-3.0.8.jar",
+          "size": 7584,
+          "sha512": "c12126a3fea72dc58dfe5bbcb753a9abc5056d4d96351021a0b2ca7d2507b4445b8c16092971c37b346189e3165509ca3a904ecb271be5f17be2352babfdb35e",
+          "sha256": "8d527bd87c33015215247212367d62d7f1e1f45f139bde50d482444a0ffe7d51",
+          "sha1": "b00ad33020724d1ff44264bb9d8bf28e44d1e92f",
+          "md5": "5cecc4724cd1b9a70bac18e832d76871"
+        }
+      ]
+    }
+  ]
+}

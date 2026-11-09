@@ -1,0 +1,94 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "definition",
+    "version": "3.0.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "definition-3.0.8.jar",
+          "url": "definition-3.0.8.jar",
+          "size": 767769,
+          "sha512": "62db7aca9b16b3bedf03fb5e7464e4b87acbcc2850486eeef695d77ac87956fb963e42c5e7ab66b489aec413f444ca3b1223eaf35ac43f2602788fa8561467e3",
+          "sha256": "5820ee12eb2a6a58770c8056f0ca57699c9bffa9e4682123ed263ec1fd480e13",
+          "sha1": "a7994e396914e800d17079ad42db2400c54948fe",
+          "md5": "b5bb386b5de30cdc80b03978f9ebfda4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.107.Final"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "toml-core",
+          "version": {
+            "requires": "1.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "definition-3.0.8.jar",
+          "url": "definition-3.0.8.jar",
+          "size": 767769,
+          "sha512": "62db7aca9b16b3bedf03fb5e7464e4b87acbcc2850486eeef695d77ac87956fb963e42c5e7ab66b489aec413f444ca3b1223eaf35ac43f2602788fa8561467e3",
+          "sha256": "5820ee12eb2a6a58770c8056f0ca57699c9bffa9e4682123ed263ec1fd480e13",
+          "sha1": "a7994e396914e800d17079ad42db2400c54948fe",
+          "md5": "b5bb386b5de30cdc80b03978f9ebfda4"
+        }
+      ]
+    }
+  ]
+}
