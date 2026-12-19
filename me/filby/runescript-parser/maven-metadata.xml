@@ -3,8 +3,8 @@
   <groupId>me.filby</groupId>
   <artifactId>runescript-parser</artifactId>
   <versioning>
-    <latest>0.0.8-openrune</latest>
-    <release>0.0.8-openrune</release>
+    <latest>0.0.9-openrune</latest>
+    <release>0.0.9-openrune</release>
     <versions>
       <version>0.0.1-openrune</version>
       <version>0.0.3-openrune</version>
@@ -13,7 +13,8 @@
       <version>0.0.6-openrune</version>
       <version>0.0.7-openrune</version>
       <version>0.0.8-openrune</version>
+      <version>0.0.9-openrune</version>
     </versions>
-    <lastUpdated>20261021135948</lastUpdated>
+    <lastUpdated>20261219165054</lastUpdated>
   </versioning>
 </metadata>

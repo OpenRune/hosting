@@ -1,0 +1,101 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "filestore",
+    "version": "3.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "filestore-3.0.9.jar",
+          "url": "filestore-3.0.9.jar",
+          "size": 115182,
+          "sha512": "a56a5dddd4310d43ae67aba8cf93e19ad62ad669ecc3f3c7a946f0b9aa1f8334216cb1aa1eac485fc16c1851acd716eab34c4d45db51e22a5ed94f190cc6d9ab",
+          "sha256": "369fcef3196658658940611ae23666027daa1d1c60102d1489135664684d58cb",
+          "sha1": "868f3f0c23566306667bfd6635b69c67509fa806",
+          "md5": "6f1a338277e518aad0cfcbbb127c2062"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "definition",
+          "version": {
+            "requires": "3.0.9"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.107.Final"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "filesystem",
+          "version": {
+            "requires": "3.0.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "filestore-3.0.9.jar",
+          "url": "filestore-3.0.9.jar",
+          "size": 115182,
+          "sha512": "a56a5dddd4310d43ae67aba8cf93e19ad62ad669ecc3f3c7a946f0b9aa1f8334216cb1aa1eac485fc16c1851acd716eab34c4d45db51e22a5ed94f190cc6d9ab",
+          "sha256": "369fcef3196658658940611ae23666027daa1d1c60102d1489135664684d58cb",
+          "sha1": "868f3f0c23566306667bfd6635b69c67509fa806",
+          "md5": "6f1a338277e518aad0cfcbbb127c2062"
+        }
+      ]
+    }
+  ]
+}

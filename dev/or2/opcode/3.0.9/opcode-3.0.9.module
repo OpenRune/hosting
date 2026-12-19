@@ -1,0 +1,94 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "opcode",
+    "version": "3.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "opcode-3.0.9.jar",
+          "url": "opcode-3.0.9.jar",
+          "size": 126645,
+          "sha512": "075382554415ce29e21644a6551ef7183838c59ed764fb83b4b8223b323f94217137ccf6206e83d4492d8f5a3be209d61f0e779e16b3f02b0a6a1ff8519d7c1b",
+          "sha256": "29154d7721b994e5742cfe44fc68a26f619fd5fd56ceedf48712302626512394",
+          "sha1": "139dede5edbd141ec4960f111756b37805e46df0",
+          "md5": "d38d3088b01ca747abd4b311ae152f1c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.107.Final"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "definition",
+          "version": {
+            "requires": "3.0.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "opcode-3.0.9.jar",
+          "url": "opcode-3.0.9.jar",
+          "size": 126645,
+          "sha512": "075382554415ce29e21644a6551ef7183838c59ed764fb83b4b8223b323f94217137ccf6206e83d4492d8f5a3be209d61f0e779e16b3f02b0a6a1ff8519d7c1b",
+          "sha256": "29154d7721b994e5742cfe44fc68a26f619fd5fd56ceedf48712302626512394",
+          "sha1": "139dede5edbd141ec4960f111756b37805e46df0",
+          "md5": "d38d3088b01ca747abd4b311ae152f1c"
+        }
+      ]
+    }
+  ]
+}

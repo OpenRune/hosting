@@ -1,0 +1,94 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "osrs",
+    "version": "3.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "osrs-3.0.9.jar",
+          "url": "osrs-3.0.9.jar",
+          "size": 105215,
+          "sha512": "67472e1733ee275e292c07dfe52295b3a133a3a0ab1b345a37ca6ecd2944330e6c957f1480f6a34f4b70e96dc0901e816f7c515618406ad4b4f5b12f7949b743",
+          "sha256": "b9f73ae83811b3a09778109a5829151c1d9fb41627d9274e917b69fb7017c13a",
+          "sha1": "d642058d51deb1b258970845314e17087586c7ad",
+          "md5": "1e1813628ce2452048d637bc47f47d81"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.107.Final"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "definition",
+          "version": {
+            "requires": "3.0.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "osrs-3.0.9.jar",
+          "url": "osrs-3.0.9.jar",
+          "size": 105215,
+          "sha512": "67472e1733ee275e292c07dfe52295b3a133a3a0ab1b345a37ca6ecd2944330e6c957f1480f6a34f4b70e96dc0901e816f7c515618406ad4b4f5b12f7949b743",
+          "sha256": "b9f73ae83811b3a09778109a5829151c1d9fb41627d9274e917b69fb7017c13a",
+          "sha1": "d642058d51deb1b258970845314e17087586c7ad",
+          "md5": "1e1813628ce2452048d637bc47f47d81"
+        }
+      ]
+    }
+  ]
+}

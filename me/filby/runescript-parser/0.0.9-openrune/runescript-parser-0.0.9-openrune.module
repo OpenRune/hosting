@@ -1,0 +1,157 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "me.filby",
+    "module": "runescript-parser",
+    "version": "0.0.9-openrune",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.antlr",
+          "module": "antlr4-runtime",
+          "version": {
+            "requires": "4.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "runescript-parser-0.0.9-openrune.jar",
+          "url": "runescript-parser-0.0.9-openrune.jar",
+          "size": 230914,
+          "sha512": "2f2ed7a973a58ce97ce3c71d06db5c9994e8c382407bfeed82151a1d27e88c2318c394f14e3da6dee405f786c50ddeb94d45b0144b71305f637dfcbe6c65dbe3",
+          "sha256": "dc482ef7f19fe7dadd71276d61647af2f5453cb4a71da5eb6287bb23bb049bc8",
+          "sha1": "5a37d6d6fda50b71a50f260081df11ee82e91de5",
+          "md5": "da003c13b513d08eb0e92aee1e46c700"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.4.0-jre"
+          },
+          "excludes": [
+            {
+              "group": "com.google.j2objc",
+              "module": "j2objc-annotations"
+            },
+            {
+              "group": "com.google.code.findbugs",
+              "module": "jsr305"
+            },
+            {
+              "group": "org.codehaus.mojo",
+              "module": "animal-sniffer-annotations"
+            },
+            {
+              "group": "com.google.errorprone",
+              "module": "error_prone_annotations"
+            }
+          ]
+        },
+        {
+          "group": "org.antlr",
+          "module": "antlr4-runtime",
+          "version": {
+            "requires": "4.10.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "runescript-parser-0.0.9-openrune.jar",
+          "url": "runescript-parser-0.0.9-openrune.jar",
+          "size": 230914,
+          "sha512": "2f2ed7a973a58ce97ce3c71d06db5c9994e8c382407bfeed82151a1d27e88c2318c394f14e3da6dee405f786c50ddeb94d45b0144b71305f637dfcbe6c65dbe3",
+          "sha256": "dc482ef7f19fe7dadd71276d61647af2f5453cb4a71da5eb6287bb23bb049bc8",
+          "sha1": "5a37d6d6fda50b71a50f260081df11ee82e91de5",
+          "md5": "da003c13b513d08eb0e92aee1e46c700"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "runescript-parser-0.0.9-openrune-sources.jar",
+          "url": "runescript-parser-0.0.9-openrune-sources.jar",
+          "size": 73065,
+          "sha512": "1aac1d2aa6dbea0b55beb99d608c5979ba705b7b2826de932b56e734f78e193faac9716705dba7b37a732ca3fefc85859f072fbdf74fb9c68e63e3e5427f1fbc",
+          "sha256": "5f1aac9c183e363cfb988dd41e3e20b3b65a6ab2748da79f3d747ee2e0de7a53",
+          "sha1": "0cf8646b4b3d1d84d13655a5c43d3ec5a6d725a2",
+          "md5": "4f7cf3c8cda6aa13d82d8c81e57b9973"
+        },
+        {
+          "name": "runescript-parser-0.0.9-openrune-sources.jar",
+          "url": "runescript-parser-0.0.9-openrune-sources.jar",
+          "size": 73065,
+          "sha512": "1aac1d2aa6dbea0b55beb99d608c5979ba705b7b2826de932b56e734f78e193faac9716705dba7b37a732ca3fefc85859f072fbdf74fb9c68e63e3e5427f1fbc",
+          "sha256": "5f1aac9c183e363cfb988dd41e3e20b3b65a6ab2748da79f3d747ee2e0de7a53",
+          "sha1": "0cf8646b4b3d1d84d13655a5c43d3ec5a6d725a2",
+          "md5": "4f7cf3c8cda6aa13d82d8c81e57b9973"
+        }
+      ]
+    }
+  ]
+}

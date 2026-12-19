@@ -1,0 +1,87 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "filesystem",
+    "version": "3.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "filesystem-3.0.9.jar",
+          "url": "filesystem-3.0.9.jar",
+          "size": 53962,
+          "sha512": "e146c0a9bca0fe0b3bb93ba2653af5125efca261fc4452d92903b2fcdc12417d30c54202dc61233ce55dae59158799a72564c19c76c193fcdfaaa9a11b13157f",
+          "sha256": "ce7599e05473e9407dde24b8bb96323e8b4c66f087e98febac0766b71c9dcc31",
+          "sha1": "89f022ba861d5112f76465bef80738c538c1c598",
+          "md5": "8fcb1c3e377d308643ac109334fcc8bb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "filesystem-3.0.9.jar",
+          "url": "filesystem-3.0.9.jar",
+          "size": 53962,
+          "sha512": "e146c0a9bca0fe0b3bb93ba2653af5125efca261fc4452d92903b2fcdc12417d30c54202dc61233ce55dae59158799a72564c19c76c193fcdfaaa9a11b13157f",
+          "sha256": "ce7599e05473e9407dde24b8bb96323e8b4c66f087e98febac0766b71c9dcc31",
+          "sha1": "89f022ba861d5112f76465bef80738c538c1c598",
+          "md5": "8fcb1c3e377d308643ac109334fcc8bb"
+        }
+      ]
+    }
+  ]
+}

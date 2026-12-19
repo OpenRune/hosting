@@ -1,0 +1,94 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.or2",
+    "module": "rs3",
+    "version": "3.0.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.4.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "rs3-3.0.9.jar",
+          "url": "rs3-3.0.9.jar",
+          "size": 9532,
+          "sha512": "bccb2b5f5b7609142454f76076c436f6b85d4fac68c415235b2b08a23ef457f091bb334b2e0343b5b8c4ebbabbfdec6af0fda45c1d32273586a7bccb1616d073",
+          "sha256": "cbc506e718c4449d5cb855281324be34f22c7e1237a80a3533f59683996c3047",
+          "sha1": "0d845030c4281d0f7ab3549975887e10b4cebeed",
+          "md5": "177313d3efe757696900fdebcf674a62"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.michael-bull.kotlin-inline-logger",
+          "module": "kotlin-inline-logger",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-buffer",
+          "version": {
+            "requires": "4.1.107.Final"
+          }
+        },
+        {
+          "group": "dev.or2",
+          "module": "definition",
+          "version": {
+            "requires": "3.0.9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rs3-3.0.9.jar",
+          "url": "rs3-3.0.9.jar",
+          "size": 9532,
+          "sha512": "bccb2b5f5b7609142454f76076c436f6b85d4fac68c415235b2b08a23ef457f091bb334b2e0343b5b8c4ebbabbfdec6af0fda45c1d32273586a7bccb1616d073",
+          "sha256": "cbc506e718c4449d5cb855281324be34f22c7e1237a80a3533f59683996c3047",
+          "sha1": "0d845030c4281d0f7ab3549975887e10b4cebeed",
+          "md5": "177313d3efe757696900fdebcf674a62"
+        }
+      ]
+    }
+  ]
+}
