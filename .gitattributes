@@ -1,0 +1,9 @@
+# Checksums must be computed over the bytes git stores. A Windows checkout
+# with autocrlf rewrites these text files to CRLF; a checksum recomputed
+# there matches nothing once the file is served with LF endings.
+*.pom text eol=lf
+*.module text eol=lf
+*.md5 text eol=lf
+*.sha1 text eol=lf
+*.sha256 text eol=lf
+*.sha512 text eol=lf
